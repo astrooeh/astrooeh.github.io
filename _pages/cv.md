@@ -5,7 +5,7 @@ title: cv
 nav: true
 nav_order: 4
 cv_pdf: cv.pdf
-description: My full academic CV, updated July 2026.
+description: My full academic CV, updated November 2026.
 ---
 
 <iframe

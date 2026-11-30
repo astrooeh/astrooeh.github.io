@@ -9,7 +9,7 @@ nav_order: 2
 
 <!-- _pages/publications.md -->
 
-On my first author papers I am the corresponding author. The full and current list is available on my [ORCID record](https://orcid.org/0000-0001-6529-9769) and in my [NASA ADS library](https://ui.adsabs.harvard.edu/user/libraries/BcIepM6FQ6SD-Cxnkp8stQ).
+On my first author papers I am the corresponding author.I have an h index of h=6. The full and current list is available on my [ORCID record](https://orcid.org/0000-0001-6529-9769) and in my [NASA ADS library](https://ui.adsabs.harvard.edu/user/libraries/BcIepM6FQ6SD-Cxnkp8stQ).
 
 {% include bib_search.liquid %}
 
